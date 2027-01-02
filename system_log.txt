@@ -1,0 +1,334 @@
+حجم نهایی: 5.37MB)
+2026-12-30 14:59:49 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2026-12-30 14:59:49 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed16_v17.mp4'...
+2026-12-30 14:59:51 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1giZR6MYAaq0qvI3usf2pNXe4QPqLS6oH/view?usp=drivesdk
+2026-12-30 14:59:52 - INFO - 💾 وضعیت با موفقیت ذخیره شد. تعداد کل ویدیوهای موفق: 17
+2026-12-30 14:59:52 - INFO - 🗑️ ویدیوها در فضای موقت قرار داشتند و به صورت خودکار پاک‌سازی شدند.
+2026-12-30 14:59:52 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2026-12-30 22:25:01 - INFO - === شروع عملیات جدید ===
+2026-12-30 22:25:01 - INFO - 🌐 آدرس IP فعلی سیستم: 64.236.161.25
+2026-12-30 22:25:02 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2026-12-30 22:25:02 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2026-12-30 22:25:02 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2026-12-30 22:25:03 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2026-12-30 22:25:03 - INFO - عکس انتخاب شده برای پردازش: d.png
+2026-12-30 22:25:03 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 17 | سید (Seed) این اجرا: 17
+2026-12-30 22:25:03 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 2/10 | ویدیوی 8 از 10)
+2026-12-30 22:25:03 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2026-12-30 22:25:03 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2026-12-30 22:25:03 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-30 22:25:03 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2026-12-30 22:25:03 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2026-12-30 22:25:03 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2026-12-30 22:25:04 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2026-12-30 22:25:04 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2026-12-30 22:25:04 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-30 22:25:04 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-30 22:25:04 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=ab9eab36-7092-4d40-b315-ef3a2a54d688 "HTTP/1.1 200 OK"
+2026-12-30 22:26:04 - WARNING - ⚠️ صف سرور شلوغ است و کارت گرافیک آزاد نیست (Timeout 60s).
+2026-12-30 22:26:04 - INFO - ⏳ سیستم به مدت 60 ثانیه صبر می‌کند... (تلاش 1 از 10)
+2026-12-30 22:27:04 - INFO - ⏱️ زمان سپری‌شده در صف انتظار تا این لحظه: 1 دقیقه و 0 ثانیه
+2026-12-30 22:27:05 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-30 22:27:05 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-30 22:27:05 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=ab9eab36-7092-4d40-b315-ef3a2a54d688 "HTTP/1.1 200 OK"
+2026-12-30 22:27:05 - WARNING - ⚠️ سهمیه استفاده از پردازش گرافیکی (ZeroGPU Quota) تمام شده است.
+2026-12-30 22:27:05 - WARNING -    - درخواست فرآیند: 126 ثانیه
+2026-12-30 22:27:05 - WARNING -    - سهمیه فعلی باقی‌مانده شما: 54 ثانیه
+2026-12-30 22:27:05 - WARNING -    - زمان انتظار اعلام شده توسط سرور: 23:57:59
+2026-12-30 22:27:05 - WARNING - 🛑 زمان انتظار مورد نیاز (23:57:59) از حد مجاز بیشتر است. عملیات متوقف می‌شود.
+2026-12-30 22:27:05 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: You have exceeded your ZeroGPU quota (126s requested vs. 54s left). Try again in 23:57:59. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-30 22:27:05 - WARNING - ⚠️ ظرفیت یا سهمیه سرور به اتمام رسیده است.
+2026-12-30 22:27:05 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2026-12-30 22:27:05 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed17.txt' به صورت محلی ایجاد شد.
+2026-12-30 22:27:05 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed17.txt'...
+2026-12-30 22:27:06 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1ZNdUh59wWBhhp1uARyCML55U3c5yIVNS/view?usp=drivesdk
+2026-12-30 22:27:06 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2026-12-31 04:16:48 - INFO - === شروع عملیات جدید ===
+2026-12-31 04:16:48 - INFO - 🌐 آدرس IP فعلی سیستم: 4.149.236.242
+2026-12-31 04:16:49 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2026-12-31 04:16:49 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2026-12-31 04:16:50 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2026-12-31 04:16:50 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2026-12-31 04:16:50 - INFO - عکس انتخاب شده برای پردازش: d.png
+2026-12-31 04:16:50 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 17 | سید (Seed) این اجرا: 17
+2026-12-31 04:16:50 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 2/10 | ویدیوی 8 از 10)
+2026-12-31 04:16:50 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2026-12-31 04:16:50 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2026-12-31 04:16:51 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-31 04:16:51 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2026-12-31 04:16:51 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2026-12-31 04:16:51 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2026-12-31 04:16:51 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2026-12-31 04:16:52 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2026-12-31 04:16:52 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-31 04:16:53 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-31 04:16:53 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=ae411b6c-d22d-4e63-b765-d8d869d3b99f "HTTP/1.1 200 OK"
+2026-12-31 04:18:05 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/cc24e7d90ad68f704895ad54f40862dc3e9dad434632767882cebb6f82434bed/tmp7o9kse_h.mp4 "HTTP/1.1 200 OK"
+2026-12-31 04:18:06 - INFO - 🎬 ویدیوی خام با موفقیت از سرور دریافت شد.
+2026-12-31 04:18:06 - INFO - 🛠️ شروع فرآیند تعمیر و فشرده‌سازی ویدیو با FFmpeg (CRF: 12 | YUV420P)...
+2026-12-31 04:18:11 - INFO - ✅ ویدیوی استاندارد با موفقیت ساخته شد! (حجم خام: 40.84MB ⬅️ حجم نهایی: 5.27MB)
+2026-12-31 04:18:11 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2026-12-31 04:18:11 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed17_v18.mp4'...
+2026-12-31 04:18:13 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/15PDDETbI_qTmFI-DJ1vP2uKFuQ_HhiGL/view?usp=drivesdk
+2026-12-31 04:18:14 - INFO - 💾 وضعیت با موفقیت ذخیره شد. تعداد کل ویدیوهای موفق: 18
+2026-12-31 04:18:14 - INFO - 🗑️ ویدیوها در فضای موقت قرار داشتند و به صورت خودکار پاک‌سازی شدند.
+2026-12-31 04:18:14 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2026-12-31 12:20:46 - INFO - === شروع عملیات جدید ===
+2026-12-31 12:20:47 - INFO - 🌐 آدرس IP فعلی سیستم: 52.173.162.105
+2026-12-31 12:20:48 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2026-12-31 12:20:48 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2026-12-31 12:20:48 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2026-12-31 12:20:49 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2026-12-31 12:20:49 - INFO - عکس انتخاب شده برای پردازش: d.png
+2026-12-31 12:20:49 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 18 | سید (Seed) این اجرا: 18
+2026-12-31 12:20:49 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 2/10 | ویدیوی 9 از 10)
+2026-12-31 12:20:49 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2026-12-31 12:20:49 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2026-12-31 12:20:49 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-31 12:20:49 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2026-12-31 12:20:49 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2026-12-31 12:20:49 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2026-12-31 12:20:50 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2026-12-31 12:20:50 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2026-12-31 12:20:50 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-31 12:20:50 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-31 12:20:50 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=092e182e-20c4-4c3f-91c1-f6d56a4bbfc9 "HTTP/1.1 200 OK"
+2026-12-31 12:22:01 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/1be463556f414334bf3abf07ef7f25f9ef366da18a87957649b466cd41bb97d7/tmpn0ez2khx.mp4 "HTTP/1.1 200 OK"
+2026-12-31 12:22:02 - INFO - 🎬 ویدیوی خام با موفقیت از سرور دریافت شد.
+2026-12-31 12:22:02 - INFO - 🛠️ شروع فرآیند تعمیر و فشرده‌سازی ویدیو با FFmpeg (CRF: 12 | YUV420P)...
+2026-12-31 12:22:07 - INFO - ✅ ویدیوی استاندارد با موفقیت ساخته شد! (حجم خام: 41.93MB ⬅️ حجم نهایی: 5.44MB)
+2026-12-31 12:22:07 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2026-12-31 12:22:07 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed18_v19.mp4'...
+2026-12-31 12:22:08 - WARNING - Encountered 403 Forbidden with reason "storageQuotaExceeded"
+2026-12-31 12:22:08 - ERROR - ❌ خطا در آپلود فایل به گوگل درایو: <HttpError 403 when requesting None returned "The user's Drive storage quota has been exceeded.". Details: "[{'message': "The user's Drive storage quota has been exceeded.", 'domain': 'usageLimits', 'reason': 'storageQuotaExceeded'}]">
+2026-12-31 12:22:08 - WARNING - ⚠️ آپلود به گوگل درایو ناموفق بود. تلاش مجدد... (تلاش 1 از 10)
+2026-12-31 12:22:13 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-31 12:22:13 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-31 12:22:13 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=092e182e-20c4-4c3f-91c1-f6d56a4bbfc9 "HTTP/1.1 200 OK"
+2026-12-31 12:22:14 - WARNING - ⚠️ سهمیه استفاده از پردازش گرافیکی (ZeroGPU Quota) تمام شده است.
+2026-12-31 12:22:14 - WARNING -    - درخواست فرآیند: 126 ثانیه
+2026-12-31 12:22:14 - WARNING -    - سهمیه فعلی باقی‌مانده شما: -22 ثانیه
+2026-12-31 12:22:14 - WARNING -    - زمان انتظار اعلام شده توسط سرور: 23:58:36
+2026-12-31 12:22:14 - WARNING - 🛑 زمان انتظار مورد نیاز (23:58:36) از حد مجاز بیشتر است. عملیات متوقف می‌شود.
+2026-12-31 12:22:14 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: You have exceeded your ZeroGPU quota (126s requested vs. -22s left). Try again in 23:58:36. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-31 12:22:14 - WARNING - ⚠️ ظرفیت یا سهمیه سرور به اتمام رسیده است.
+2026-12-31 12:22:14 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2026-12-31 12:22:14 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed18.txt' به صورت محلی ایجاد شد.
+2026-12-31 12:22:14 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed18.txt'...
+2026-12-31 12:22:15 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/13mJCn6TmnRMJ3jVET2qvxNblAY21RgYd/view?usp=drivesdk
+2026-12-31 12:22:15 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2026-12-31 21:08:49 - INFO - === شروع عملیات جدید ===
+2026-12-31 21:08:49 - INFO - 🌐 آدرس IP فعلی سیستم: 20.118.252.179
+2026-12-31 21:08:50 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2026-12-31 21:08:50 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2026-12-31 21:08:50 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2026-12-31 21:08:51 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2026-12-31 21:08:51 - INFO - عکس انتخاب شده برای پردازش: d.png
+2026-12-31 21:08:51 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 18 | سید (Seed) این اجرا: 18
+2026-12-31 21:08:51 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 2/10 | ویدیوی 9 از 10)
+2026-12-31 21:08:51 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2026-12-31 21:08:51 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2026-12-31 21:08:51 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-31 21:08:51 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2026-12-31 21:08:51 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2026-12-31 21:08:52 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=6b6ea0ba-595f-4564-ac5b-e1bee51387c0 "HTTP/1.1 200 OK"
+2026-12-31 21:09:59 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/8ab4a40c5b6fce342ece3d7830ac612678adcdff4cfecf1c537e939ce92bd2c3/tmpwku7arhs.mp4 "HTTP/1.1 200 OK"
+2026-12-31 21:09:59 - INFO - 🎬 ویدیوی خام با موفقیت از سرور دریافت شد.
+2026-12-31 21:09:59 - INFO - 🛠️ شروع فرآیند تعمیر و فشرده‌سازی ویدیو با FFmpeg (CRF: 12 | YUV420P)...
+2026-12-31 21:10:04 - INFO - ✅ ویدیوی استاندارد با موفقیت ساخته شد! (حجم خام: 41.93MB ⬅️ حجم نهایی: 5.46MB)
+2026-12-31 21:10:04 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2026-12-31 21:10:04 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed18_v19.mp4'...
+2026-12-31 21:10:05 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1hWkyxSpIQ6wnNjsFeILn2gSbJnGyi0Cc/view?usp=drivesdk
+2026-12-31 21:10:07 - INFO - 💾 وضعیت با موفقیت ذخیره شد. تعداد کل ویدیوهای موفق: 19
+2026-12-31 21:10:07 - INFO - 🗑️ ویدیوها در فضای موقت قرار داشتند و به صورت خودکار پاک‌سازی شدند.
+2026-12-31 21:10:07 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-01 02:29:52 - INFO - === شروع عملیات جدید ===
+2027-01-01 02:29:53 - INFO - 🌐 آدرس IP فعلی سیستم: 64.236.169.102
+2027-01-01 02:29:54 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-01 02:29:54 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-01 02:29:54 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-01 02:29:55 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-01 02:29:55 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-01 02:29:55 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 19 | سید (Seed) این اجرا: 19
+2027-01-01 02:29:55 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 2/10 | ویدیوی 10 از 10)
+2027-01-01 02:29:55 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-01 02:29:55 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-01 02:29:55 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-01 02:29:55 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-01 02:29:55 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-01 02:29:55 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-01 02:29:56 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-01 02:29:56 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-01 02:29:56 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-01 02:29:56 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-01 02:29:56 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=8fafebaf-0e4c-4fcb-8f18-922bd2b7b5b6 "HTTP/1.1 200 OK"
+2027-01-01 02:31:09 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/5a4e6dac5339f73d286652304b85df1c1caa9f566f5285b00565c84f74f018bf/tmp8ydbo8b6.mp4 "HTTP/1.1 200 OK"
+2027-01-01 02:31:09 - INFO - 🎬 ویدیوی خام با موفقیت از سرور دریافت شد.
+2027-01-01 02:31:09 - INFO - 🛠️ شروع فرآیند تعمیر و فشرده‌سازی ویدیو با FFmpeg (CRF: 12 | YUV420P)...
+2027-01-01 02:31:15 - INFO - ✅ ویدیوی استاندارد با موفقیت ساخته شد! (حجم خام: 41.96MB ⬅️ حجم نهایی: 5.42MB)
+2027-01-01 02:31:15 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2027-01-01 02:31:15 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed19_v20.mp4'...
+2027-01-01 02:31:16 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1mofdWEvuigspI_pTCj_BPFmgvkwVBEaH/view?usp=drivesdk
+2027-01-01 02:31:17 - INFO - 💾 وضعیت با موفقیت ذخیره شد. تعداد کل ویدیوهای موفق: 20
+2027-01-01 02:31:17 - INFO - 🗑️ ویدیوها در فضای موقت قرار داشتند و به صورت خودکار پاک‌سازی شدند.
+2027-01-01 02:31:17 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-01 08:20:16 - INFO - === شروع عملیات جدید ===
+2027-01-01 08:20:16 - INFO - 🌐 آدرس IP فعلی سیستم: 3.42.157.124
+2027-01-01 08:20:17 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-01 08:20:17 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-01 08:20:17 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-01 08:20:18 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-01 08:20:18 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-01 08:20:18 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 20 | سید (Seed) این اجرا: 20
+2027-01-01 08:20:18 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 3/10 | ویدیوی 1 از 10)
+2027-01-01 08:20:18 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-01 08:20:18 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-01 08:20:19 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-01 08:20:19 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-01 08:20:19 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-01 08:20:19 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-01 08:20:19 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-01 08:20:19 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-01 08:20:20 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-01 08:20:20 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-01 08:20:20 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=0726d67d-05cb-45cc-b25f-ab6024f380ba "HTTP/1.1 200 OK"
+2027-01-01 08:20:21 - WARNING - ⚠️ سهمیه استفاده از پردازش گرافیکی (ZeroGPU Quota) تمام شده است.
+2027-01-01 08:20:21 - WARNING -    - درخواست فرآیند: 126 ثانیه
+2027-01-01 08:20:21 - WARNING -    - سهمیه فعلی باقی‌مانده شما: 40 ثانیه
+2027-01-01 08:20:21 - WARNING -    - زمان انتظار اعلام شده توسط سرور: 5:33:15
+2027-01-01 08:20:21 - WARNING - 🛑 زمان انتظار مورد نیاز (5:33:15) از حد مجاز بیشتر است. عملیات متوقف می‌شود.
+2027-01-01 08:20:21 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: You have exceeded your ZeroGPU quota (126s requested vs. 40s left). Try again in 5:33:15. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-01 08:20:21 - WARNING - ⚠️ ظرفیت یا سهمیه سرور به اتمام رسیده است.
+2027-01-01 08:20:21 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2027-01-01 08:20:21 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed20.txt' به صورت محلی ایجاد شد.
+2027-01-01 08:20:21 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed20.txt'...
+2027-01-01 08:20:22 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1uNag3ZFHM8Ei-vyrCqGA6vgSKyevY5Cq/view?usp=drivesdk
+2027-01-01 08:20:22 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-01 17:46:33 - INFO - === شروع عملیات جدید ===
+2027-01-01 17:46:33 - INFO - 🌐 آدرس IP فعلی سیستم: 172.174.150.156
+2027-01-01 17:46:34 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-01 17:46:34 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-01 17:46:34 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-01 17:46:35 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-01 17:46:35 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-01 17:46:35 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 20 | سید (Seed) این اجرا: 20
+2027-01-01 17:46:35 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 3/10 | ویدیوی 1 از 10)
+2027-01-01 17:46:35 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-01 17:46:35 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-01 17:46:35 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-01 17:46:35 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-01 17:46:36 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=f41a3891-862f-43e4-8317-f76f84318fb8 "HTTP/1.1 200 OK"
+2027-01-01 17:47:36 - WARNING - ⚠️ صف سرور شلوغ است و کارت گرافیک آزاد نیست (Timeout 60s).
+2027-01-01 17:47:36 - INFO - ⏳ سیستم به مدت 60 ثانیه صبر می‌کند... (تلاش 1 از 10)
+2027-01-01 17:48:36 - INFO - ⏱️ زمان سپری‌شده در صف انتظار تا این لحظه: 1 دقیقه و 0 ثانیه
+2027-01-01 17:48:36 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-01 17:48:36 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-01 17:48:36 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=f41a3891-862f-43e4-8317-f76f84318fb8 "HTTP/1.1 200 OK"
+2027-01-01 17:48:36 - WARNING - ⚠️ سهمیه استفاده از پردازش گرافیکی (ZeroGPU Quota) تمام شده است.
+2027-01-01 17:48:36 - WARNING -    - درخواست فرآیند: 126 ثانیه
+2027-01-01 17:48:36 - WARNING -    - سهمیه فعلی باقی‌مانده شما: 54 ثانیه
+2027-01-01 17:48:36 - WARNING -    - زمان انتظار اعلام شده توسط سرور: 23:57:59
+2027-01-01 17:48:36 - WARNING - 🛑 زمان انتظار مورد نیاز (23:57:59) از حد مجاز بیشتر است. عملیات متوقف می‌شود.
+2027-01-01 17:48:36 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: You have exceeded your ZeroGPU quota (126s requested vs. 54s left). Try again in 23:57:59. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-01 17:48:36 - WARNING - ⚠️ ظرفیت یا سهمیه سرور به اتمام رسیده است.
+2027-01-01 17:48:36 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2027-01-01 17:48:36 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed20.txt' به صورت محلی ایجاد شد.
+2027-01-01 17:48:36 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed20.txt'...
+2027-01-01 17:48:38 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1AayCMA_Lomd8ZsJP094LjrtV6EYtCq4K/view?usp=drivesdk
+2027-01-01 17:48:38 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-02 01:24:32 - INFO - === شروع عملیات جدید ===
+2027-01-02 01:24:32 - INFO - 🌐 آدرس IP فعلی سیستم: 20.14.78.131
+2027-01-02 01:24:33 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-02 01:24:33 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-02 01:24:34 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-02 01:24:35 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-02 01:24:35 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-02 01:24:35 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 20 | سید (Seed) این اجرا: 20
+2027-01-02 01:24:35 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 3/10 | ویدیوی 1 از 10)
+2027-01-02 01:24:35 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-02 01:24:35 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-02 01:24:35 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-02 01:24:35 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-02 01:24:35 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-02 01:24:35 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-02 01:24:36 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-02 01:24:36 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-02 01:24:36 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-02 01:24:36 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-02 01:24:37 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=695194f3-478e-4ef6-9e64-2aad5c3d45f7 "HTTP/1.1 200 OK"
+2027-01-02 01:25:42 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/d8ec46f7f225c6204c3bfa8ea7305ba16d0b754abc6bfce5aa9d5fc8b3d3a533/tmpye1n3nph.mp4 "HTTP/1.1 200 OK"
+2027-01-02 01:25:43 - INFO - 🎬 ویدیوی خام با موفقیت از سرور دریافت شد.
+2027-01-02 01:25:43 - INFO - 🛠️ شروع فرآیند تعمیر و فشرده‌سازی ویدیو با FFmpeg (CRF: 12 | YUV420P)...
+2027-01-02 01:25:49 - INFO - ✅ ویدیوی استاندارد با موفقیت ساخته شد! (حجم خام: 42.21MB ⬅️ حجم نهایی: 5.53MB)
+2027-01-02 01:25:49 - INFO - 🟢 پردازش بدون معطلی انجام شد. منابع در اولین تلاش در دسترس سیستم قرار گرفتند.
+2027-01-02 01:25:49 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'd_seed20_v21.mp4'...
+2027-01-02 01:25:50 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1gBEdMGwBdLnPZYcejfHSNf7xGhEOoNu9/view?usp=drivesdk
+2027-01-02 01:25:51 - INFO - 💾 وضعیت با موفقیت ذخیره شد. تعداد کل ویدیوهای موفق: 21
+2027-01-02 01:25:51 - INFO - 🗑️ ویدیوها در فضای موقت قرار داشتند و به صورت خودکار پاک‌سازی شدند.
+2027-01-02 01:25:51 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-02 05:51:17 - INFO - === شروع عملیات جدید ===
+2027-01-02 05:51:18 - INFO - 🌐 آدرس IP فعلی سیستم: 20.120.252.54
+2027-01-02 05:51:19 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-02 05:51:19 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-02 05:51:19 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-02 05:51:20 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-02 05:51:20 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-02 05:51:20 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 21 | سید (Seed) این اجرا: 21
+2027-01-02 05:51:20 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 3/10 | ویدیوی 2 از 10)
+2027-01-02 05:51:20 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-02 05:51:20 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-02 05:51:20 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-02 05:51:20 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-02 05:51:21 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-02 05:51:21 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-02 05:51:21 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-02 05:51:21 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-02 05:51:22 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-02 05:51:22 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-02 05:51:22 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=34fe7af7-c674-4a69-80dc-a8b428008ecc "HTTP/1.1 200 OK"
+2027-01-02 05:52:29 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/fe65f73f3eeb66f06634f3b3913ccd595e6f7c764de6c5bb49d725aa8cf8436f/tmp92tg6ev4.mp4 "HTTP/1.1 403 Forbidden"
+2027-01-02 05:52:29 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: Client error '403 Forbidden' for url 'https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/file=/tmp/gradio/fe65f73f3eeb66f06634f3b3913ccd595e6f7c764de6c5bb49d725aa8cf8436f/tmp92tg6ev4.mp4'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2027-01-02 05:52:29 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2027-01-02 05:52:29 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed21.txt' به صورت محلی ایجاد شد.
+2027-01-02 05:52:29 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed21.txt'...
+2027-01-02 05:52:30 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1eLDBmWtPiTG_pPYb7PCiYv0D9WylpYkv/view?usp=drivesdk
+2027-01-02 05:52:30 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
+2027-01-02 14:30:00 - INFO - === شروع عملیات جدید ===
+2027-01-02 14:30:00 - INFO - 🌐 آدرس IP فعلی سیستم: 172.185.47.213
+2027-01-02 14:30:02 - INFO - 💾 لیست آی‌پی‌ها با موفقیت در مخزن گیت‌هاب ذخیره شد.
+2027-01-02 14:30:02 - WARNING - ⚠️ هشدار: متغیر محیطی 'HF_TOKEN' یافت نشد. پردازش با دسترسی عمومی اجرا می‌شود.
+2027-01-02 14:30:02 - INFO - 📥 در حال دانلود عکس 'd.png' از گوگل درایو...
+2027-01-02 14:30:03 - INFO - ✅ عکس 'd.png' با موفقیت در مسیر موقت ذخیره شد.
+2027-01-02 14:30:03 - INFO - عکس انتخاب شده برای پردازش: d.png
+2027-01-02 14:30:03 - INFO - 🌱 تعداد ویدیوهای موفق قبلی: 21 | سید (Seed) این اجرا: 21
+2027-01-02 14:30:03 - INFO - 🎬 اکشن این اجرا: [پرامپت مخفی در سکرت‌ها] (اکشن 3/10 | ویدیوی 2 از 10)
+2027-01-02 14:30:03 - INFO - 🔄 در حال بررسی وضعیت زنده بودن سرور: r3gm/wan2-2-fp8da-aoti-preview
+2027-01-02 14:30:03 - INFO - 📊 استعلام لایو سرور r3gm/wan2-2-fp8da-aoti-preview: [وضعیت: RUNNING] | [سخت‌افزار: {'current': 'zero-a10g', 'requested': 'zero-a10g'}]
+2027-01-02 14:30:04 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-02 14:30:04 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview "HTTP/1.1 200 OK"
+2027-01-02 14:30:04 - INFO - HTTP Request: GET https://huggingface.co/api/spaces/r3gm/wan2-2-fp8da-aoti-preview/runtime "HTTP/1.1 200 OK"
+2027-01-02 14:30:04 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/config "HTTP/1.1 200 OK"
+2027-01-02 14:30:04 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/info?serialize=False "HTTP/1.1 200 OK"
+2027-01-02 14:30:05 - INFO - HTTP Request: HEAD https://huggingface.co/api/telemetry/py_client/initiated "HTTP/1.1 200 OK"
+2027-01-02 14:30:05 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/upload "HTTP/1.1 200 OK"
+2027-01-02 14:30:06 - INFO - HTTP Request: POST https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/join "HTTP/1.1 200 OK"
+2027-01-02 14:30:06 - INFO - HTTP Request: GET https://r3gm-wan2-2-fp8da-aoti-preview.hf.space/gradio_api/queue/data?session_hash=6970c189-f9f4-432b-a4a4-b5e28b3ffbbe "HTTP/1.1 200 OK"
+2027-01-02 14:31:42 - ERROR - ❌ خطا در سرور r3gm/wan2-2-fp8da-aoti-preview: GPU task aborted
+2027-01-02 14:31:42 - WARNING - ⚠️ فرآیند در سرور لغو شد.
+2027-01-02 14:31:42 - ERROR - ❌ عملیات روی تمام سرورها با شکست مواجه شد.
+2027-01-02 14:31:42 - INFO - 📄 فایل گزارش عدم موفقیت 'failed_d_seed21.txt' به صورت محلی ایجاد شد.
+2027-01-02 14:31:42 - INFO - ☁️ در حال اتصال به گوگل درایو برای آپلود 'failed_d_seed21.txt'...
+2027-01-02 14:31:44 - INFO - ✅ فایل با موفقیت در گوگل درایو آپلود شد! لینک مشاهده: https://drive.google.com/file/d/1jDJvjiTGECgSTVbr2JyJTBDj1496Cabe/view?usp=drivesdk
+2027-01-02 14:31:44 - INFO - 🗑️ فایل عکس موقت پس از پردازش حذف شد.
